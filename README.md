@@ -1,0 +1,1 @@
+# yuito2672sei1118.github.io
